@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { getAllSettings, defaultTheme, defaultSite } from "@/lib/settings";
 import { RevealObserver } from "@/components/site/Motion";
+import ServiceWorkerRegister from "@/components/site/ServiceWorkerRegister";
 import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
 
@@ -22,7 +23,7 @@ async function loadTheme() {
 
 export async function generateMetadata(): Promise<Metadata> {
   const { seo, site } = await loadTheme();
-  const title = seo.defaultTitle || `${site.siteName} - GURATIKE`;
+  const title = seo.defaultTitle || `${site.siteName} - Jado Sinza & Esther`;
   return {
     metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
     title: { default: title, template: seo.titleTemplate || "%s - GURATIKE" },
@@ -126,6 +127,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             dangerouslySetInnerHTML={{ __html: themeInit }}
           />
           <RevealObserver />
+          <ServiceWorkerRegister />
           {children}
           <script
             type="application/ld+json"
