@@ -6,8 +6,17 @@ const PERIODIC_TAG = "guratike-refresh";
 
 export default function ServiceWorkerRegister() {
   useEffect(() => {
-    if (process.env.NODE_ENV !== "production") return;
-    if (!("serviceWorker" in navigator)) return;
+    // Set NEXT_PUBLIC_SW_DEV=true in .env.local to test the worker with `next dev`
+    const enabled =
+      process.env.NODE_ENV === "production" || process.env.NEXT_PUBLIC_SW_DEV === "true";
+    if (!enabled) {
+      console.info("[SW] registration skipped (development build)");
+      return;
+    }
+    if (!("serviceWorker" in navigator)) {
+      console.info("[SW] not supported in this browser");
+      return;
+    }
 
     const flushOutbox = () =>
       navigator.serviceWorker.controller?.postMessage({ type: "FLUSH_OUTBOX" });
@@ -49,6 +58,7 @@ export default function ServiceWorkerRegister() {
           });
         });
 
+        console.info("[SW] registered, scope:", reg.scope);
         reg.update().catch(() => {});
         registerPeriodicSync();
       } catch (err) {

@@ -63,8 +63,11 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     (async () => {
       const cache = await caches.open(STATIC_CACHE);
-      await cache.add(new Request(OFFLINE_URL, { cache: "reload" }));
-      await Promise.allSettled(PRECACHE.slice(1).map((u) => cache.add(u)));
+      // allSettled: one missing file must never stop the worker from installing
+      const results = await Promise.allSettled(PRECACHE.map((u) => cache.add(new Request(u, { cache: "reload" }))));
+      results.forEach((r, i) => {
+        if (r.status === "rejected") console.warn("[SW] precache failed:", PRECACHE[i]);
+      });
       await self.skipWaiting();
     })()
   );
