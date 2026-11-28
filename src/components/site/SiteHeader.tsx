@@ -174,7 +174,9 @@ export function SiteHeader({
                   return (
                     <a
                       key={a.label}
-                      href="#"
+                      href={a.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       onClick={close}
                       className={cn("flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 transition-colors", T.hover)}
                     >
@@ -263,7 +265,7 @@ export function SiteHeader({
               {APPS.map((a) => {
                 const Icon = a.icon;
                 return (
-                  <a key={a.label} href="#" className={cn("flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 transition-colors", T.hover)}>
+                  <a key={a.label} href={a.url} target="_blank" rel="noopener noreferrer" className={cn("flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2 transition-colors", T.hover)}>
                     <Icon size={18} className={T.muted} />
                     <span className="flex flex-col leading-tight">
                       <span className="text-sm font-semibold">{a.label}</span>

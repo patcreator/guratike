@@ -12,12 +12,12 @@ export const COUNTRIES: CodeLabel[] = [
   { code: "KE", label: "Kenya" },
 ];
 
-export const APPS: { label: string; hint: string; icon: LucideIcon }[] = [
-  { label: "Android", hint: "Google Play", icon: Smartphone },
-  { label: "iOS", hint: "App Store", icon: Smartphone },
-  { label: "Windows", hint: "Desktop app", icon: Monitor },
-  { label: "macOS", hint: "Desktop app", icon: Laptop },
-  { label: "USSD", hint: "Works without internet", icon: Hash },
+export const APPS: { label: string; hint: string; icon: LucideIcon; url?: string }[] = [
+  { label: "Android", hint: "Google Play", icon: Smartphone, url: "https://pub-763b71597acf47128ea7146f85f059e8.r2.dev/apps/GURATIKE.apk" },
+  // { label: "iOS", hint: "App Store", icon: Smartphone, url: "https://apps.apple.com/app/id123456789" },
+  { label: "Windows", hint: "Desktop app", icon: Monitor, url: "https://www.microsoft.com/store/apps/9NBLGGH4XVJQ" },
+  // { label: "macOS", hint: "Desktop app", icon: Laptop, url: "https://apps.apple.com/app/id123456789" },
+  // { label: "USSD", hint: "Works without internet", icon: Hash },
 ];
 
 export const QUICK_PRESETS: { id: DatePreset; label: string; icon: LucideIcon }[] = [
