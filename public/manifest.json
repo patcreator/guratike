@@ -1,0 +1,97 @@
+{
+  "id": "/",
+  "name": "GURATIKE",
+  "short_name": "GURATIKE",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "description": "Discover and book live music, gospel, and community events in Rwanda with GURATIKE.",
+  "lang": "en",
+  "dir": "ltr",
+  "theme_color": "#C1121F",
+  "background_color": "#131010",
+  "orientation": "any",
+  "categories": [
+    "entertainment",
+    "music",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+  {
+    "src": "/Screenshots/home.png",
+    "type": "image/png",
+    "description": "GURATIKE event discovery homepage"
+  },
+  {
+    "src": "/Screenshots/event-details-page.png",
+    "type": "image/png",
+    "description": "Event details page with ticket selection"
+  },
+  {
+    "src": "/Screenshots/event-details-modal.png",
+    "type": "image/png",
+    "description": "Event details modal"
+  },
+  {
+    "src": "/Screenshots/event-payment-modal.png",
+    "type": "image/png",
+    "description": "Ticket booking and payment form"
+  },
+  {
+    "src": "/Screenshots/event-success-payment-page.png",
+    "type": "image/png",
+    "description": "Payment confirmation and digital ticket"
+  },
+  {
+    "src": "/Screenshots/pay-modal.png",
+    "type": "image/png",
+    "description": "Payment confirmation screen"
+  },
+  {
+    "src": "/Screenshots/ticket-sample.png",
+    "type": "image/png",
+    "description": "Sample event ticket"
+  },
+  {
+    "src": "/Screenshots/wait-for-payment.png",
+    "type": "image/png",
+    "description": "Payment processing screen"
+  }
+    ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Browse Events",
+      "short_name": "Events",
+      "url": "/events",
+      "description": "Find and book upcoming events."
+    },
+    {
+      "name": "Explore Organizers",
+      "short_name": "Organizers",
+      "url": "/organizers",
+      "description": "Discover event organizers."
+    },
+    {
+      "name": "Read News",
+      "short_name": "News",
+      "url": "/news",
+      "description": "Read the latest GURATIKE news."
+    }
+  ]
+}

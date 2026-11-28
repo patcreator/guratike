@@ -53,6 +53,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     robots: { index: true, follow: true },
     alternates: { canonical: "/" },
+    manifest: "/manifest.json",
   };
 }
 
