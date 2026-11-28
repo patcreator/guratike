@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.guratike.rw",
+        "sha256_cert_fingerprints": ["38:23:AA:A4:B5:21:61:1F:F9:FB:12:A3:F6:F0:C6:EA:0E:8F:C6:F5:F7:12:D9:3C:A1:69:02:AA:EA:22:73:E3"]
+      }
+    }]
