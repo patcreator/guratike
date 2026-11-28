@@ -580,3 +580,15 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@media (display-mode: window-controls-overlay) {
+  body { padding-top: env(titlebar-area-height, 0px); }
+  body::before {
+    content: "";
+    position: fixed; top: 0; left: 0; right: 0;
+    height: env(titlebar-area-height, 0px);
+    background: var(--ink);
+    -webkit-app-region: drag; app-region: drag;
+    z-index: 9999;
+  }
+}

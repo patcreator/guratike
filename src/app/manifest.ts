@@ -1,6 +1,12 @@
 import type { MetadataRoute } from "next";
 
-export default function manifest(): MetadataRoute.Manifest {
+// Next's Manifest type can lag behind the spec, so newer fields are added here.
+type AppManifest = MetadataRoute.Manifest & {
+  launch_handler?: { client_mode: string | string[] };
+  edge_side_panel?: { preferred_width?: number };
+};
+
+export default function manifest(): AppManifest {
   return {
     id: "/",
     name: "GURATIKE",
@@ -17,6 +23,11 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#C1121F",
     background_color: "#131010",
     categories: ["events", "entertainment", "music", "lifestyle"],
+
+    // Reuse the already-open window when the app is launched again
+    launch_handler: { client_mode: ["navigate-existing", "auto"] },
+    // Usable in the Edge sidebar at narrow widths
+    edge_side_panel: { preferred_width: 480 },
 
     icons: [
       {
