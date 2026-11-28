@@ -14,9 +14,12 @@ export const COUNTRIES: CodeLabel[] = [
 
 export const APPS: { label: string; hint: string; icon: LucideIcon; url?: string }[] = [
   { label: "Android", hint: "Google Play", icon: Smartphone, url: "https://pub-763b71597acf47128ea7146f85f059e8.r2.dev/apps/GURATIKE.apk" },
-  // { label: "iOS", hint: "App Store", icon: Smartphone, url: "https://apps.apple.com/app/id123456789" },
-  { label: "Windows", hint: "Desktop app", icon: Monitor, url: "https://www.microsoft.com/store/apps/9NBLGGH4XVJQ" },
-  // { label: "macOS", hint: "Desktop app", icon: Laptop, url: "https://apps.apple.com/app/id123456789" },
+  { label: "Windows", hint: "Desktop app", icon: Monitor, url: "https://pub-763b71597acf47128ea7146f85f059e8.r2.dev/apps/GURATIKE.exe" },
+  // { label: "macOS", hint: "Desktop app", icon: Laptop, url: "https://pub-763b71597acf47128ea7146f85f059e8.r2.dev/apps/GURATIKE-macOS-AppleSilicon.dmg" },
+  // { label: "Windows", hint: "Install app", icon: Monitor, url: "/install/windows" },
+  // { label: "Android", hint: "Install app", icon: Smartphone, url: "/install/android" },
+  { label: "iOS", hint: "Add to Home Screen", icon: Smartphone, url: "/install/ios" },
+  { label: "macOS", hint: "Add to Dock", icon: Laptop, url: "/install/mac" },
   // { label: "USSD", hint: "Works without internet", icon: Hash },
 ];
 
