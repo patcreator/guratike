@@ -22,7 +22,7 @@ async function loadTheme() {
 
 export async function generateMetadata(): Promise<Metadata> {
   const { seo, site } = await loadTheme();
-  const title = seo.defaultTitle || `${site.siteName} - Jado Sinza & Esther`;
+  const title = seo.defaultTitle || `${site.siteName} - GURATIKE`;
   return {
     metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
     title: { default: title, template: seo.titleTemplate || "%s - GURATIKE" },
@@ -53,7 +53,26 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     robots: { index: true, follow: true },
     alternates: { canonical: "/" },
-    manifest: "/manifest.json",
+
+    // PWA: app/manifest.ts is served at /manifest.webmanifest
+    // (use "/manifest.json" only if the file lives at public/manifest.json)
+    manifest: "/manifest.webmanifest",
+    applicationName: "GURATIKE",
+    appleWebApp: {
+      capable: true,
+      statusBarStyle: "black-translucent",
+    },
+    icons: {
+      icon: [
+        { url: "/appstore-images/ios/32.png", sizes: "32x32", type: "image/png" },
+        { url: "/appstore-images/ios/16.png", sizes: "16x16", type: "image/png" },
+      ],
+      apple: [
+        { url: "/appstore-images/ios/180.png", sizes: "180x180" },
+        { url: "/appstore-images/ios/152.png", sizes: "152x152" },
+        { url: "/appstore-images/ios/167.png", sizes: "167x167" },
+      ],
+    },
   };
 }
 
@@ -101,13 +120,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <meta name="apple-mobile-web-app-title" content="GURATIKE" />
         </head>
         <body className="antialiased">
-          <Script 
-            id="theme-init" 
+          <Script
+            id="theme-init"
             // strategy="beforeInteractive"
             dangerouslySetInnerHTML={{ __html: themeInit }}
-            >
-            {themeInit}
-          </Script>
+          />
           <RevealObserver />
           {children}
           <script

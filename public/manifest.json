@@ -1,97 +1,136 @@
 {
-  "id": "/",
+  "id": "g_u_r_a_t_i_k_e",
   "name": "GURATIKE",
   "short_name": "GURATIKE",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "description": "Discover and book live music, gospel, and community events in Rwanda with GURATIKE.",
+  "description": "Discover and book events in Rwanda with GURATIKE.",
+  "start_url": "https://guratike-online.vercel.app",
+  "scope": "https://guratike-online.vercel.app",
   "lang": "en",
   "dir": "ltr",
-  "theme_color": "#C1121F",
-  "background_color": "#131010",
+  "display": "minimal-ui",
   "orientation": "any",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
   "categories": [
+    "events",
     "entertainment",
     "music",
     "lifestyle"
   ],
   "icons": [
     {
-      "src": "/web-app-manifest-192x192.png",
+      "src": "/appstore-images/android/launchericon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/appstore-images/android/launchericon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/appstore-images/android/launchericon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/appstore-images/android/launchericon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/appstore-images/android/launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/appstore-images/android/launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/appstore-images/android/launchericon-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/web-app-manifest-512x512.png",
+      "src": "/appstore-images/android/launchericon-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
   ],
   "screenshots": [
-  {
-    "src": "/Screenshots/home.png",
-    "type": "image/png",
-    "description": "GURATIKE event discovery homepage"
-  },
-  {
-    "src": "/Screenshots/event-details-page.png",
-    "type": "image/png",
-    "description": "Event details page with ticket selection"
-  },
-  {
-    "src": "/Screenshots/event-details-modal.png",
-    "type": "image/png",
-    "description": "Event details modal"
-  },
-  {
-    "src": "/Screenshots/event-payment-modal.png",
-    "type": "image/png",
-    "description": "Ticket booking and payment form"
-  },
-  {
-    "src": "/Screenshots/event-success-payment-page.png",
-    "type": "image/png",
-    "description": "Payment confirmation and digital ticket"
-  },
-  {
-    "src": "/Screenshots/pay-modal.png",
-    "type": "image/png",
-    "description": "Payment confirmation screen"
-  },
-  {
-    "src": "/Screenshots/ticket-sample.png",
-    "type": "image/png",
-    "description": "Sample event ticket"
-  },
-  {
-    "src": "/Screenshots/wait-for-payment.png",
-    "type": "image/png",
-    "description": "Payment processing screen"
-  }
-    ],
+    {
+      "src": "/Screenshots/home.png",
+      "type": "image/png",
+      "description": "GURATIKE event discovery homepage"
+    },
+    {
+      "src": "/Screenshots/event-details-page.png",
+      "type": "image/png",
+      "description": "Event details page with ticket selection"
+    },
+    {
+      "src": "/Screenshots/event-details-modal.png",
+      "type": "image/png",
+      "description": "Event details modal"
+    },
+    {
+      "src": "/Screenshots/event-payment-modal.png",
+      "type": "image/png",
+      "description": "Ticket booking and payment form"
+    },
+    {
+      "src": "/Screenshots/event-success-payment-page.png",
+      "type": "image/png",
+      "description": "Payment confirmation and digital ticket"
+    },
+    {
+      "src": "/Screenshots/pay-modal.png",
+      "type": "image/png",
+      "description": "Payment confirmation screen"
+    },
+    {
+      "src": "/Screenshots/ticket-sample.png",
+      "type": "image/png",
+      "description": "Sample event ticket"
+    },
+    {
+      "src": "/Screenshots/wait-for-payment.png",
+      "type": "image/png",
+      "description": "Payment processing screen"
+    }
+  ],
   "related_applications": [],
   "prefer_related_applications": false,
   "shortcuts": [
     {
-      "name": "Browse Events",
-      "short_name": "Events",
-      "url": "/events",
-      "description": "Find and book upcoming events."
+      "name": "Home",
+      "url": "https://guratike-online.vercel.app",
+      "description": "Home page to guratike-online"
     },
     {
-      "name": "Explore Organizers",
-      "short_name": "Organizers",
-      "url": "/organizers",
-      "description": "Discover event organizers."
+      "name": "Events",
+      "url": "https://guratike-online.vercel.app/events",
+      "description": "Explore all guratike online"
     },
     {
-      "name": "Read News",
-      "short_name": "News",
-      "url": "/news",
-      "description": "Read the latest GURATIKE news."
+      "name": "Organizer",
+      "url": "https://guratike-online.vercel.app/organizer",
+      "description": "Create and manger your events portal"
+    },
+    {
+      "name": "Create Events",
+      "url": "https://guratike-online.vercel.app/organizer/create",
+      "description": "Create Events"
     }
   ]
 }
