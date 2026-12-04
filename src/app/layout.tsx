@@ -25,7 +25,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const { seo, site } = await loadTheme();
   const title = seo.defaultTitle || `${site.siteName} - Jado Sinza & Esther`;
   return {
-    metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
+    metadataBase: new URL(process.env.SITE_URL || "https://guratike-online.vercel.app"),
     title: { default: title, template: seo.titleTemplate || "%s - GURATIKE" },
     description: seo.defaultDescription || site.tagline,
     keywords: seo.keywords ?? ["Jado Sinza", "Rwandan gospel", "GURATIKE"],
@@ -136,7 +136,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 "@context": "https://schema.org",
                 "@type": "Organization",
                 name: site.siteName,
-                url: process.env.SITE_URL || "https://sinzauniversal.com",
+                url: process.env.SITE_URL || "https://guratike-online.vercel.app",
                 logo: "/images/album-inkuru.jpg",
                 description: site.tagline,
                 address: {
